@@ -1,0 +1,32 @@
+{
+  "expo": {
+    "name": "ConnectedServicesApp",
+    "slug": "connected-services-app",
+    "version": "1.0.0",
+    "scheme": "connectedservicesapp",
+    "orientation": "portrait",
+    "icon": "./assets/favicon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/favicon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#020617"
+    },
+    "experiments": {
+      "typedRoutes": true
+    },
+    "plugins": [
+      "expo-router",
+      "expo-location",
+      "expo-camera",
+      "expo-media-library",
+      "expo-sharing",
+      "expo-barcode-scanner"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "REPLACE_WITH_REAL_ID"
+      }
+    }
+  }
+}
